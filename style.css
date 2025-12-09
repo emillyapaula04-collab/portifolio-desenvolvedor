@@ -39,12 +39,6 @@ h5{
    
 }
 
-.navbar{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
 /* Estilo da Lista de Navegação (onde estão os links) */
 .navbar ul {
     list-style: none; /* Remove os marcadores de lista */
