@@ -26,12 +26,16 @@ body {
 
 /* Foto de perfil */
 .logo img {
-    width: 50px;
-    height: 50px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 2px solid #ffffff;
-    cursor: pointer;
+    width: 45px;              /* tamanho do círculo */
+    height: 45px;
+    border-radius: 50%;       /* deixa redondo */
+    overflow: hidden;         /* corta o excesso da imagem */
+    border: 2px solid #fff;   /* borda branca */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #6895fd; /* Fundo azul (caso imagem não carregue) */
+    cursor: pointer;/* Mostra a "mãozinha" ao passar o mouse */
     transition: transform 0.3s;
 }
 
@@ -70,6 +74,7 @@ body {
 .sobre {
     padding: 40px;
     text-align: left;
+    margin-top: 170px;
 }
 
 h4 {
@@ -81,10 +86,17 @@ h2 {
     margin: 10px 0;
 }
 
-h5 {
+h3 {
     color: #f5eeea;
     max-width: 700px;
     line-height: 1.6;
+}
+
+.logo_absoluta{
+    position: absolute;
+    top: 15%;
+    left: 70%;
+    border-radius: 50%; 
 }
 
 /* ===== RODAPÉ ===== */
@@ -101,4 +113,30 @@ footer {
 footer span {
     color: #ffffff;
     font-weight: bold;
+}
+
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    text-align: center;
+    background-color: rgb(103, 85, 180);
+    padding: 30px 0;
+}
+
+.footer>img{
+    width: 50px;
+    height: 50px;
+    opacity: 0.7;
+    transition: opacity 0.4s;
+}
+
+.footer>img:hover{
+    opacity: 1;
+    cursor: pointer;
+}
+
+.footer>p{
+    color: white;
 }
